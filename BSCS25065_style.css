@@ -1,0 +1,302 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap');
+
+/* General Body and Main Container Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: black; /* Dark background for contrast */
+    color: #333;
+}
+
+/* Main Content */
+main {
+    padding: 20px;
+}
+
+/* Header and Navbar Styling */
+header {
+    background: linear-gradient(90deg, #ff3d00, #ff9100); /* Red-Orange Gradient */
+    padding: 12px 20px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+}
+
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    padding: 14px 20px;
+    display: block;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+    background-color: #ffeb3b;
+    color: #d32f2f;
+    border-radius: 5px;
+}
+
+/* Home Page Sections */
+.about.us.section {
+    position: relative;
+    color: white;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.INTRO.IMAGE {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: auto;
+    padding: 10px;
+}
+
+.website.name.on.image {
+    position: absolute;
+    bottom: -6%;
+    left: 50%;
+    transform: translate(-50%, 0);
+    font-family: 'Dancing Script', cursive;
+    font-size: 5em;
+    font-weight: 700;
+    color: #fff;
+    text-shadow:
+        -2px -2px 0 #ff3d00,
+        2px -2px 0 #ff3d00,
+        -2px 2px 0 #ff3d00,
+        2px 2px 0 #ff3d00,
+        0 0 20px rgba(0, 0, 0, 0.7);
+    letter-spacing: 2px;
+    line-height: 1;
+}
+
+.tagline.on.image {
+    position: absolute;
+    top: 20%; /* adjust placement */
+    left: 50%;
+    transform: translate(-50%, 0);
+    font-family: 'Dancing Script', cursive;
+    font-size: 3em;
+    font-weight: 700;
+    background: linear-gradient(90deg, #ff3d00, #ffea00); /* red to yellow */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 
+        2px 2px 6px rgba(0, 0, 0, 0.6);
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+.INTRODUCTION {
+    color: yellow;
+}
+
+/* Products Section */
+.products.section {
+    text-align: center;
+    padding: 60px 0;
+    position: relative;
+    background: linear-gradient(180deg, #fff8e1, #ffe0b2);
+}
+
+.products.image.container {
+    position: relative;
+    display: inline-block;
+}
+
+.large.image.with.text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: auto;
+    padding: 10px;
+}
+
+.products.text.overlay {
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.products.button {
+    background: linear-gradient(90deg, #ff3d00, #ff9100);
+    color: rgb(206, 15, 15);
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 1em;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+.products.button:hover {
+    background: #ffeb3b;
+    color: #d32f2f;
+    transform: scale(1.05);
+}
+
+/* Footer Styling */
+footer {
+    background-color: #1c1c1c;
+    color: #f5f5f5;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    font-size: 0.95em;
+    letter-spacing: 1px;
+}
+
+/* Products Page Styling */
+.products.container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+.product.box {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product.box:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.product.image {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.product.details {
+    flex-grow: 1;
+}
+
+.product.details h3 {
+    margin-top: 0;
+    color: #d32f2f;
+}
+
+.out.of.stock {
+    color: #c62828;
+    font-weight: bold;
+}
+
+.in.stock {
+    color: #2e7d32;
+    font-weight: bold;
+}
+
+.product.description {
+    font-size: 0.95em;
+    color: #666;
+}
+
+/* Contact Page Styling */
+.contact.box {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    max-width: 500px;
+    margin: 50px auto;
+    box-shadow: 6px 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.contact.box h2 {
+    color: #ff3d00;
+}
+
+.social.media {
+    margin-top: 20px;
+}
+
+.social.media a {
+    color: #333;
+    font-size: 2em;
+    margin: 0 12px;
+    transition: color 0.3s ease;
+}
+
+.social.media a:hover {
+    color: #ff9100;
+}
+
+
+#chatbot-container {
+  width: 250px;
+  height: 350px;
+  border: 1px solid #999;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: white;
+}
+
+#chat-header {
+  padding: 8px;
+  font-weight: bold;
+  border-bottom: 1px solid #ccc;
+  text-align: center;
+  background: #f4f4f4;
+}
+
+#chat-log {
+  flex-grow: 1;
+  padding: 10px;
+  overflow-y: auto;
+  font-size: 14px;
+}
+
+#chat-input {
+  display: flex;
+  border-top: 1px solid #ccc;
+}
+
+#user-input {
+  flex: 1;
+  padding: 6px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+#chat-input button {
+  padding: 6px 10px;
+  border: none;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+#chat-input button:hover {
+  background: #0056b3;
+}
